@@ -21,6 +21,7 @@ if ($quantidade == 1) {
     if (password_verify($senha, $senha_banco)) {
         session_start();
         $_SESSION['nome'] = $usuario['nome'];
+        $_SESSION['idusuario'] = $usuario['idusuario'];
         header("Location: home.php");
     } else {
         header("Location: index.php");

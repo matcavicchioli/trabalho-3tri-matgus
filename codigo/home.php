@@ -9,6 +9,13 @@
     <title>Document</title>
 </head>
 <body>
+    
+    <h1>Cadastro de Produtos</h1>
+    <a href="produto/form_produto.php"><button>Cadastrar Produto</button></a> <br><br>
+    
+    
+    
     <a href="regras.php" target="_blank">Regras do trabalho</a> <br><br>
+    <a href="deslogar.php">Deslogar</a>
 </body>
 </html>
