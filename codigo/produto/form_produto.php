@@ -6,7 +6,7 @@
     <title>Cadastro de Produto</title>
 </head>
 <body>
-    <form action="salvar_produto.php" method="POST">
+    <form action="salvar_produto.php" method="POST" enctype="multipart/form-data">
         <h6>Nome do Produto:</h6>
         <input type="text" id="nome" name="nome"><br><br>
 

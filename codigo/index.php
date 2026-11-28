@@ -7,7 +7,6 @@
 </head>
 <body>
     <a href="regras.php" target="_blank">Regras do trabalho</a> <br><br>
-    
-
+    <a href="cad_usuario.php">Não Possui uma conta? Cadastre-se aqui.</a> <br><br>
 </body>
 </html>
