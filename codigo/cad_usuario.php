@@ -9,10 +9,10 @@
 
 <body>
     <form action="salvar_usuario.php" method="POST">
-        <h6>Nome:</h6>
-        <input type="text"name="nome"><br><br>
+        <h4>Nome:</h4>
+        <input type="text" name="nome"><br><br>
 
-        <h6>Senha:</h6>
+        <h4>Senha:</h4>
         <input type="password" name="senha"><br><br>
         
         <input type="submit" value="Cadastrar">
