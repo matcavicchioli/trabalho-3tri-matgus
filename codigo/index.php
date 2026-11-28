@@ -7,5 +7,6 @@
 </head>
 <body>
     a
+    <br> <a href="regras.php">Regras do trabalho</a>
 </body>
 </html>
