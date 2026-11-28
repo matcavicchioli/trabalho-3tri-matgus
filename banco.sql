@@ -36,6 +36,7 @@ CREATE TABLE IF NOT EXISTS `banco_ppt`.`produto` (
   `idproduto` INT NOT NULL,
   `nome` VARCHAR(45) NOT NULL,
   `preco` DECIMAL(8,2) NOT NULL,
+  `estoque` INT NOT NULL,
   PRIMARY KEY (`idproduto`))
 ENGINE = InnoDB;
 
@@ -85,17 +86,17 @@ INSERT INTO `cliente` (`idcliente`, `nome`, `email`, `cidade`) VALUES
 (10, 'Joao Pedro', 'joao.pedro@email.com', 'Carmo do Rio Verde');
 
 -- Dados da tabela produto (somente portas, porcas e tortas)
-INSERT INTO `produto` (`idproduto`, `nome`, `preco`) VALUES
-(1, 'Porta de carvalho', 250.00),
-(2, 'Porca sextavada de aço', 0.50),
-(3, 'Torta de limão', 45.00),
-(4, 'Porta de mogno', 320.00),
-(5, 'Porca borboleta', 0.75),
-(6, 'Torta de chocolate', 55.00),
-(7, 'Porta de pinus', 280.00),
-(8, 'Porca autotravante', 0.60),
-(9, 'Torta de morango', 40.00),
-(10, 'Porta de madeira maciça', 350.00);
+INSERT INTO `produto` (`idproduto`, `nome`, `preco`, `estoque`) VALUES
+(1, 'Porta de carvalho', 250.00, 12),
+(2, 'Porca sextavada de aço', 0.50, 500),
+(3, 'Torta de limão', 45.00, 18),
+(4, 'Porta de mogno', 320.00, 8),
+(5, 'Porca borboleta', 0.75, 350),
+(6, 'Torta de chocolate', 55.00, 15),
+(7, 'Porta de pinus', 280.00, 20),
+(8, 'Porca autotravante', 0.60, 420),
+(9, 'Torta de morango', 40.00, 10),
+(10, 'Porta de madeira maciça', 350.00, 6);
 
 -- Dados da tabela pedido
 INSERT INTO `pedido` (`idpedido`, `idproduto`, `idcliente`, `quantidade`, `data_pedido`) VALUES
