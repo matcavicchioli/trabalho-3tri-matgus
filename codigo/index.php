@@ -6,7 +6,8 @@
     <title>Document</title>
 </head>
 <body>
-    a
-    <br> <a href="regras.php" target="_blank">Regras do trabalho</a>
+    <a href="regras.php" target="_blank">Regras do trabalho</a> <br><br>
+    
+
 </body>
 </html>

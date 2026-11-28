@@ -7,17 +7,20 @@
 </head>
 <body>
     <form action="salvar_produto.php" method="POST">
-        <label for="nome">Nome do Produto:</label>
-        <input type="text" id="nome" name="nome" required><br><br>
+        <h6>Nome do Produto:</h6>
+        <input type="text" id="nome" name="nome"><br><br>
 
-        <label for="descricao">Descrição:</label>
-        <textarea id="descricao" name="descricao" required></textarea><br><br>
+        <h6>Descrição:</h6>
+        <textarea id="descricao" name="descricao"></textarea><br><br>
 
-        <label for="preco">Preço:</label>
-        <input type="number" id="preco" name="preco" step="0.01" required><br><br>
+        <h6>Preço:</h6>
+        <input type="number" id="preco" name="preco"><br><br>
 
-        <label for="quantidade">Quantidade em Estoque:</label>
-        <input type="number" id="quantidade" name="quantidade" required><br><br>
+        <h6>Quantidade em Estoque:</h6>
+        <input type="number" id="quantidade" name="quantidade"><br><br>
+
+        <h6>Foto do produto</h6>
+        <input type="file" name="foto"><br><br>
 
         <input type="submit" value="Cadastrar Produto">
     </form>
