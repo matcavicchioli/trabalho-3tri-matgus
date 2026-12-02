@@ -19,5 +19,8 @@
     <a href="pedido/lista_pedido.php"><button>Lista de Pedidos</button></a> <br><br>
     <a href="regras.php" target="_blank">Regras do trabalho</a> <br><br>
     <a href="deslogar.php">Deslogar</a>
+    <h1>Clientes</h1>
+    <a href="cliente/form_cliente.php"><button>Cadastrar Cliente</button></a> <br><br>
+    <a href="cliente/lista_cliente.php"><button>Lista de Clientes</button></a> <br><br>
 </body>
 </html>
