@@ -20,10 +20,10 @@
     <h4> <input type="checkbox"> 4 - Todo cadastro deve oferecer uma opção para edição dos registros já cadastrados;</h4>
     <h4> <input type="checkbox"> 5 - Ao menos um dos cadastros deve utilizar o campo <span>input type="checkbox"</span> com opções;</h4>
     <h4> <input type="checkbox" checked> 6 - Deve possuir ao menos uma página capaz de listar registros;</h4>
-    <h4> <input type="checkbox"> 7 - Deve possuir opções de pesquisa de registros;</h4>
+    <h4> <input type="checkbox" checked> 7 - Deve possuir opções de pesquisa de registros;</h4>
     <h4> <input type="checkbox" checked> 8 - Deve usar SESSION para controlar o acesso ao sistema (via login/senha);</h4>
     <h4> <input type="checkbox" checked> 9 - Deve trabalhar com envio de arquivos (foto ou outro que fizer sentido);</h4>
-    <h4> <input type="checkbox"> 10 - Todo o projeto deve ser estilizado com CSS (Bootstrap, por exemplo);</h4>
+    <h4> <input type="checkbox" checked> 10 - Todo o projeto deve ser estilizado com CSS (Bootstrap, por exemplo);</h4>
     <h4> <input type="checkbox" checked> 11 - Deve utilizar Docker;</h4>
     <h4> <input type="checkbox" checked> 12 - O repositório deve conter o SQL capaz de criar o banco de dados;</h4>
     <h4> <input type="checkbox" checked> 13 - O repositório deve conter o SQL capaz de inserir alguns registros em todas as tabelas;</h4>
