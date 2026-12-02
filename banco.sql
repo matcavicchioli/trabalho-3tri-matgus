@@ -124,6 +124,10 @@ INSERT INTO `pedido` (`idpedido`, `idproduto`, `idcliente`, `quantidade`, `data_
 (9, 9, 9, 3, '2026-11-09 17:25:00'),
 (10, 10, 10, 1, '2026-11-10 18:40:00');
 
+-- Dados da tabela usuario
+INSERT INTO `usuario` (`nome`, `senha`) VALUES
+('admin', '123456');
+
 
 SET SQL_MODE=@OLD_SQL_MODE;
 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS;

@@ -40,7 +40,7 @@
 
             echo "<tr>";
             echo "<td>$id_produto</td>";
-            echo "<td><img src='$foto' width='100'></td>";
+            echo "<td><img src='imagem_produto/$foto' width='100'></td>";
             echo "<td>$nome</td>";
             echo "<td>$descricao</td>";
             echo "<td>$preco</td>";

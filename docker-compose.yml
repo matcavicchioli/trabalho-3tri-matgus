@@ -16,7 +16,7 @@ services:
     volumes:
       - ./banco.sql:/docker-entrypoint-initdb.d/banco.sql
     environment:
-      - MARIADB_USER=root
+      # - MARIADB_USER=root chat recomendou tirar a linha MARIADB_USER=root, pois o usuário root já é criado por padrão no MariaDB. Se você quiser criar um usuário diferente, você pode adicionar a variável MARIADB_USER com o nome do usuário desejado.
       - MARIADB_ROOT_PASSWORD=123
     ports:
       - 3307:3306
