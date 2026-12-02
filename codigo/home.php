@@ -12,7 +12,7 @@
     
     <h1>Cadastro de Produtos</h1>
     <a href="produto/form_produto.php"><button>Cadastrar Produto</button></a> <br><br>
-    
+    <a href="produto/lista_produto.php"><button>Lista de Produtos</button></a> <br><br>
     
     
     <a href="regras.php" target="_blank">Regras do trabalho</a> <br><br>
