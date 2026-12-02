@@ -31,20 +31,21 @@
         
         //fatia os resultados em linhas (1 por 1)
         while ($linha = mysqli_fetch_array($resultados)) {
-            $id_produto = $linha['id_produto'];
+            $id_produto = $linha['idproduto'];
             $nome = $linha['nome'];
             $descricao = $linha['descricao'];
             $preco = $linha['preco'];
             $estoque = $linha['estoque'];
+            $foto = $linha['foto'];
 
 
             echo "<tr>";
             echo "<td>$id_produto</td>";
+            echo "<td><img src='$foto' width='100'></td>";
             echo "<td>$nome</td>";
             echo "<td>$descricao</td>";
             echo "<td>$preco</td>";
             echo "<td>$estoque</td>";
-            echo "<td>$id_categoria</td>";
 
             echo "<td><a href='editar_produto.php?id=$id_produto'>Editar</a></td>";
             echo "</tr>";
