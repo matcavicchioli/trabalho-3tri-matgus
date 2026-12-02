@@ -1,4 +1,3 @@
-
 <?php
 require_once "../verificar_sessao.php";
 require_once "../conexao.php";
@@ -77,8 +76,8 @@ if (!$produto) {
         <input type="text" name="nome" value="<?php echo htmlspecialchars($produto['nome']); ?>">
 
         <h3>Descrição:</h3>
-        <textarea name="descricao"><?php echo htmlspecialchars($produto['descricao']); ?></textarea>
-
+        <textarea name="descricao"><?php echo htmlspecialchars($produto['descricao'] ?? ''); ?></textarea> 
+        <!-- esse ?? '' foi recomendado pelo chat, ele verifica se ta vazio, se tiver ele retorna uma string vazia, se n ele ignora e retorna o valor normal, evita erro -->
         <h3>Preço:</h3>
         <input type="text" name="preco" value="<?php echo $produto['preco']; ?>">
 
@@ -105,4 +104,5 @@ if (!$produto) {
     <a href="lista_produto.php">Voltar</a>
 
 </body>
+
 </html>
