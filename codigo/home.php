@@ -11,11 +11,12 @@
 </head>
 <body>
     
-    <h1>Cadastro de Produtos</h1>
+    <h1>Produtos</h1>
     <a href="produto/form_produto.php"><button>Cadastrar Produto</button></a> <br><br>
     <a href="produto/lista_produto.php"><button>Lista de Produtos</button></a> <br><br>
-    
-    
+    <h1>Pedidos</h1>
+    <a href="pedido/form_pedido.php"><button>Cadastrar Pedido</button></a> <br><br>
+    <a href="pedido/lista_pedido.php"><button>Lista de Pedidos</button></a> <br><br>
     <a href="regras.php" target="_blank">Regras do trabalho</a> <br><br>
     <a href="deslogar.php">Deslogar</a>
 </body>
