@@ -33,6 +33,7 @@ if ($busca != '') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lista de produtos</title>
+    <link rel="stylesheet" href="../style.css">
 </head>
 
 <body>
@@ -51,6 +52,7 @@ if ($busca != '') {
         <input type="submit" value="Pesquisar">
 
         <a href="lista_produto.php">Limpar pesquisa</a>
+        <a href="form_produto.php"> Voltar ao cadastro</a>
 
     </form>
 

@@ -8,26 +8,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Regras do trabalho</title>
-<style>
-    body {
-        font-family: Arial, sans-serif;
-        margin: 20px;
-    }
-
-    h1 {
-        color: #333;
-    }
-
-    h4 {
-        margin-bottom: 10px;
-        font-weight: normal;
-    }
-    span {
-        font-weight: bold;
-        color: #c20a0a;
-    }
-
-</style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
